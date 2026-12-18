@@ -22,7 +22,7 @@ h2 { font-size: 18px; margin-top: 28px; padding-left: 10px; border-left: 3px sol
 a { color: var(--teal); }
 .meta { color: var(--muted); font-size: 14px; }
 section[lang] ul, section[lang] ol { padding-left: 22px; }
-.mark { display: inline-flex; align-items: center; gap: 8px; }
-.mark img { border-radius: 7px; }
+.mark { display: inline-flex; align-items: center; }
+.mark img { border-radius: 7px; margin-right: 8px; }
 footer { text-align: center; }
 .store { display: inline-block; background: var(--teal); color: var(--canvas); font-weight: 600; text-decoration: none; padding: 12px 22px; border-radius: 999px; }
