@@ -1,0 +1,27 @@
+# plantar.fit
+
+> iPhone app that scans the sole of the foot with the Face ID (TrueDepth) camera and exports a 3D file in millimetres
+> (STL, PLY or OBJ) for custom insole design and 3D printing. iPhone with Face ID, iOS 18 or later. Scans stay on the iPhone.
+> Scanning is free; the first 3 exports are free. App Store: https://apps.apple.com/app/id6836380611
+
+## Pages
+- https://mjoselli.github.io/plantar-fit/
+- https://mjoselli.github.io/plantar-fit/pt/
+- https://mjoselli.github.io/plantar-fit/es/
+- https://mjoselli.github.io/plantar-fit/fr/
+- https://mjoselli.github.io/plantar-fit/foot-scan-stl/
+- https://mjoselli.github.io/plantar-fit/pt/foot-scan-stl/
+- https://mjoselli.github.io/plantar-fit/es/foot-scan-stl/
+- https://mjoselli.github.io/plantar-fit/fr/foot-scan-stl/
+- https://mjoselli.github.io/plantar-fit/tutorial/
+- https://mjoselli.github.io/plantar-fit/pt/tutorial/
+- https://mjoselli.github.io/plantar-fit/es/tutorial/
+- https://mjoselli.github.io/plantar-fit/fr/tutorial/
+- https://mjoselli.github.io/plantar-fit/support/
+- https://mjoselli.github.io/plantar-fit/pt/support/
+- https://mjoselli.github.io/plantar-fit/es/support/
+- https://mjoselli.github.io/plantar-fit/fr/support/
+- https://mjoselli.github.io/plantar-fit/privacy/
+- https://mjoselli.github.io/plantar-fit/pt/privacy/
+- https://mjoselli.github.io/plantar-fit/es/privacy/
+- https://mjoselli.github.io/plantar-fit/fr/privacy/
