@@ -1,47 +1,160 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>plantar.fit</title>
-<meta name="description" content="3D plantar foot scanner for iPhone with Face ID. Scan the sole and export STL, PLY or OBJ in millimetres for custom insoles.">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<main>
-<header>
-  <a class="mark" href="./">plantar<span>.fit</span></a>
-  <nav aria-label="Language"><a href="#en">English</a><a href="#pt">Português</a><a href="#es">Español</a><a href="#fr">Français</a></nav>
-</header>
-
+<!-- Home page, one <section> per language; _build.py makes the pages. Images in img/, videos in video/. -->
 <section lang="en" data-l="en">
+<div class="hero">
+<div>
 <h1>3D foot scanner for custom insoles</h1>
-<p>plantar.fit scans the sole of the foot with the iPhone's Face ID camera and exports a 3D file in millimetres (STL, PLY or OBJ) for insole design software. Patients and scans stay on your iPhone.</p>
-<p>Needs an iPhone with Face ID running iOS 18 or later. Free to download on the App Store: scanning is always free and the first 3 exports are free.</p>
-<p><a href="tutorial/#en">How to scan</a> · <a href="support/#en">Support</a> · <a href="privacy/#en">Privacy Policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a></p>
+<p class="lead">Scan the sole with your iPhone's Face ID camera and take a 3D file in millimetres (STL, PLY or OBJ) to your insole design software.</p>
+<p>For podiatrists, orthotists, physical therapists and insole makers.</p>
+<p class="cta"><a class="store" href="https://apps.apple.com/app/id6836380611">Download on the App Store</a> <a href="#steps">See the steps</a></p>
+<p class="meta">iPhone with Face ID, iOS 18 or later. Scanning is always free, and so are the first 3 exports.</p>
+</div>
+<video controls playsinline preload="none" width="720" height="1280" poster="/plantar-fit/img/poster-en.webp" aria-label="20-second video of plantar.fit scanning two feet and exporting the files"><source src="/plantar-fit/video/en.mp4" type="video/mp4"></video>
+</div>
+
+<h2 id="steps">From scan to insole</h2>
+<ol class="flow">
+<li><img src="/plantar-fit/img/flow-app-en.webp" alt="plantar.fit scan screen: the sole inside the outline and the “good distance” message" width="640" height="800" loading="lazy"><h3>Scan</h3><p>Fit the sole into the outline, 25–45 cm away, and hold still for a second. Nothing touches the foot.</p></li>
+<li><img src="/plantar-fit/img/flow-scan.webp" alt="3D mesh of the sole of a left foot" width="640" height="800" loading="lazy"><h3>Check and export</h3><p>See the 3D model, the length and the width. Export both feet as STL, PLY or OBJ.</p></li>
+<li><img src="/plantar-fit/img/flow-insole.webp" alt="3D model of an insole with a heel cup and arch, made from the scan" width="640" height="800" loading="lazy"><h3>Design</h3><p>Open the file in your insole software and model the insole on the sole.</p></li>
+<li><img src="/plantar-fit/img/flow-print.webp" alt="3D printer making two TPU insoles" width="640" height="800" loading="lazy"><h3>Print or mill</h3><p>Send the design to your 3D printer or milling machine, or to your lab.</p></li>
+</ol>
+<p class="meta">The app does steps 1 and 2. The insole in step 3 was modelled from the scan in step 2, in separate software. Step 4 shows insoles from another job.</p>
+
+<h2>Inside the app</h2>
+<div class="shots" tabindex="0" role="group" aria-label="Inside the app">
+<img src="/plantar-fit/img/shot-en-1.webp" alt="Scan screen" width="600" height="1304" loading="lazy">
+<img src="/plantar-fit/img/shot-en-2.webp" alt="Both feet with length, width and quality" width="600" height="1304" loading="lazy">
+<img src="/plantar-fit/img/shot-en-3.webp" alt="The sole in 3D" width="600" height="1304" loading="lazy">
+<img src="/plantar-fit/img/shot-en-4.webp" alt="Step-by-step guide" width="600" height="1304" loading="lazy">
+<img src="/plantar-fit/img/shot-en-5.webp" alt="Patients stay on the iPhone" width="600" height="1304" loading="lazy">
+</div>
+
+<h2>Questions</h2>
+<details><summary>Which iPhones work?</summary><p>Any iPhone with Face ID running iOS 18 or later. The scan uses the TrueDepth camera on the front, so iPhones with Touch ID and iPads don’t work.</p></details>
+<details><summary>Does it work with my insole software?</summary><p>If it opens STL, PLY or OBJ files, yes. The file is the surface of the sole, in millimetres. Try it with your software: the first 3 exports are free.</p></details>
+<details><summary>Does the app design the insole?</summary><p>No. It scans the foot and exports the file. You design the insole in the software you already use.</p></details>
+<details><summary>Can I check the measurements?</summary><p>Yes. Compare the length with a ruler. If it’s off by more than 2 mm, calibrate the scale in Settings with a box of known size.</p></details>
+<details><summary>Where are patients and scans kept?</summary><p>On your iPhone. There is no account and no server.</p></details>
+<details><summary>What does it cost?</summary><p>Scanning is always free, and so are the first 3 exports. After that, buy a pack of 10 or 30 exports, or subscribe to Pro for unlimited exports. One export covers both feet.</p></details>
+<p class="meta">Measurements are for reference only. plantar.fit is not a medical device and does not make a diagnosis. <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a></p>
 </section>
 
 <section lang="pt" data-l="pt">
+<div class="hero">
+<div>
 <h1>Escâner 3D do pé para palmilhas sob medida</h1>
-<p>O plantar.fit escaneia a sola do pé com a câmera do Face ID do iPhone e exporta um arquivo 3D em milímetros (STL, PLY ou OBJ) para softwares de desenho de palmilhas. Pacientes e escaneamentos ficam no seu iPhone.</p>
-<p>Precisa de um iPhone com Face ID e iOS 18 ou mais recente. Grátis na App Store: escanear é sempre grátis e as 3 primeiras exportações também.</p>
-<p><a href="tutorial/#pt">Como escanear</a> · <a href="support/#pt">Suporte</a> · <a href="privacy/#pt">Política de Privacidade</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Termos de Uso</a></p>
+<p class="lead">Escaneie a sola com a câmera do Face ID do iPhone e leve um arquivo 3D em milímetros (STL, PLY ou OBJ) para o seu software de palmilhas.</p>
+<p>Para podólogos, ortesistas, fisioterapeutas e fabricantes de palmilhas.</p>
+<p class="cta"><a class="store" href="https://apps.apple.com/app/id6836380611">Baixar na App Store</a> <a href="#steps">Ver o passo a passo</a></p>
+<p class="meta">iPhone com Face ID e iOS 18 ou mais recente. Escanear é sempre grátis, e as 3 primeiras exportações também.</p>
+</div>
+<video controls playsinline preload="none" width="720" height="1280" poster="/plantar-fit/img/poster-pt.webp" aria-label="Vídeo de 20 segundos do plantar.fit escaneando os dois pés e exportando os arquivos"><source src="/plantar-fit/video/pt.mp4" type="video/mp4"></video>
+</div>
+
+<h2 id="steps">Do escaneamento à palmilha</h2>
+<ol class="flow">
+<li><img src="/plantar-fit/img/flow-app-pt.webp" alt="Tela de escaneamento do plantar.fit: a sola no molde e o aviso “Distância boa”" width="640" height="800" loading="lazy"><h3>Escaneie</h3><p>Encaixe a sola no molde, a 25–45 cm, e fique parado por um segundo. Nada encosta no pé.</p></li>
+<li><img src="/plantar-fit/img/flow-scan.webp" alt="Malha 3D da sola de um pé esquerdo" width="640" height="800" loading="lazy"><h3>Confira e exporte</h3><p>Veja o modelo 3D, o comprimento e a largura. Exporte os dois pés em STL, PLY ou OBJ.</p></li>
+<li><img src="/plantar-fit/img/flow-insole.webp" alt="Modelo 3D de uma palmilha com taça de calcanhar e arco, feita a partir do escaneamento" width="640" height="800" loading="lazy"><h3>Desenhe</h3><p>Abra o arquivo no seu software de palmilhas e modele a palmilha sobre a sola.</p></li>
+<li><img src="/plantar-fit/img/flow-print.webp" alt="Impressora 3D fazendo duas palmilhas em TPU" width="640" height="800" loading="lazy"><h3>Imprima ou frese</h3><p>Mande o desenho para a impressora 3D, para a fresadora ou para o seu laboratório.</p></li>
+</ol>
+<p class="meta">O app faz os passos 1 e 2. A palmilha do passo 3 foi modelada a partir do escaneamento do passo 2, em outro software. A foto do passo 4 é de outras palmilhas.</p>
+
+<h2>Por dentro do app</h2>
+<div class="shots" tabindex="0" role="group" aria-label="Por dentro do app">
+<img src="/plantar-fit/img/shot-pt-1.webp" alt="Tela de escaneamento" width="600" height="1304" loading="lazy">
+<img src="/plantar-fit/img/shot-pt-2.webp" alt="Os dois pés com comprimento, largura e qualidade" width="600" height="1304" loading="lazy">
+<img src="/plantar-fit/img/shot-pt-3.webp" alt="A sola em 3D" width="600" height="1304" loading="lazy">
+<img src="/plantar-fit/img/shot-pt-4.webp" alt="Guia passo a passo" width="600" height="1304" loading="lazy">
+<img src="/plantar-fit/img/shot-pt-5.webp" alt="Pacientes ficam no iPhone" width="600" height="1304" loading="lazy">
+</div>
+
+<h2>Dúvidas</h2>
+<details><summary>Quais iPhones funcionam?</summary><p>Qualquer iPhone com Face ID e iOS 18 ou mais recente. O escaneamento usa a câmera TrueDepth, na frente, então iPhones com Touch ID e iPads não funcionam.</p></details>
+<details><summary>Funciona com o meu software de palmilhas?</summary><p>Se ele abre STL, PLY ou OBJ, sim. O arquivo é a superfície da sola, em milímetros. Teste no seu software: as 3 primeiras exportações são grátis.</p></details>
+<details><summary>O app desenha a palmilha?</summary><p>Não. Ele escaneia o pé e exporta o arquivo. A palmilha você desenha no software que já usa.</p></details>
+<details><summary>Dá para conferir as medidas?</summary><p>Sim. Compare o comprimento com uma régua. Se a diferença passar de 2 mm, calibre a escala em Ajustes com uma caixa de medida conhecida.</p></details>
+<details><summary>Onde ficam os pacientes e os escaneamentos?</summary><p>No seu iPhone. Não há conta nem servidor.</p></details>
+<details><summary>Quanto custa?</summary><p>Escanear é sempre grátis, e as 3 primeiras exportações também. Depois, compre um pacote de 10 ou 30 exportações ou assine o Pro para exportar sem limite. Uma exportação vale para os dois pés.</p></details>
+<p class="meta">As medidas são apenas para referência. O plantar.fit não é um dispositivo médico e não faz diagnóstico. <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Termos de Uso</a></p>
 </section>
 
 <section lang="es" data-l="es">
+<div class="hero">
+<div>
 <h1>Escáner 3D del pie para plantillas a medida</h1>
-<p>plantar.fit escanea la planta del pie con la cámara de Face ID del iPhone y exporta un archivo 3D en milímetros (STL, PLY u OBJ) para software de diseño de plantillas. Los pacientes y los escaneos se quedan en tu iPhone.</p>
-<p>Requiere un iPhone con Face ID e iOS 18 o posterior. Gratis en el App Store: escanear siempre es gratis y las 3 primeras exportaciones también.</p>
-<p><a href="tutorial/#es">Cómo escanear</a> · <a href="support/#es">Soporte</a> · <a href="privacy/#es">Política de privacidad</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Términos de uso</a></p>
+<p class="lead">Escanea la planta con la cámara de Face ID del iPhone y lleva un archivo 3D en milímetros (STL, PLY u OBJ) a tu software de plantillas.</p>
+<p>Para podólogos, ortesistas, fisioterapeutas y fabricantes de plantillas.</p>
+<p class="cta"><a class="store" href="https://apps.apple.com/app/id6836380611">Descargar en el App Store</a> <a href="#steps">Ver los pasos</a></p>
+<p class="meta">iPhone con Face ID e iOS 18 o posterior. Escanear siempre es gratis, y las 3 primeras exportaciones también.</p>
+</div>
+<video controls playsinline preload="none" width="720" height="1280" poster="/plantar-fit/img/poster-es.webp" aria-label="Video de 20 segundos de plantar.fit escaneando los dos pies y exportando los archivos"><source src="/plantar-fit/video/es.mp4" type="video/mp4"></video>
+</div>
+
+<h2 id="steps">Del escaneo a la plantilla</h2>
+<ol class="flow">
+<li><img src="/plantar-fit/img/flow-app-es.webp" alt="Pantalla de escaneo de plantar.fit: la planta en el contorno y el aviso de distancia correcta" width="640" height="800" loading="lazy"><h3>Escanea</h3><p>Encaja la planta en el contorno, a 25–45 cm, y quédate quieto un segundo. Nada toca el pie.</p></li>
+<li><img src="/plantar-fit/img/flow-scan.webp" alt="Malla 3D de la planta de un pie izquierdo" width="640" height="800" loading="lazy"><h3>Revisa y exporta</h3><p>Mira el modelo 3D, el largo y el ancho. Exporta los dos pies en STL, PLY u OBJ.</p></li>
+<li><img src="/plantar-fit/img/flow-insole.webp" alt="Modelo 3D de una plantilla con copa de talón y arco, hecha a partir del escaneo" width="640" height="800" loading="lazy"><h3>Diseña</h3><p>Abre el archivo en tu software de plantillas y modela la plantilla sobre la planta del pie.</p></li>
+<li><img src="/plantar-fit/img/flow-print.webp" alt="Impresora 3D fabricando dos plantillas de TPU" width="640" height="800" loading="lazy"><h3>Imprime o fresa</h3><p>Envía el diseño a la impresora 3D, a la fresadora o a tu laboratorio.</p></li>
+</ol>
+<p class="meta">La app hace los pasos 1 y 2. La plantilla del paso 3 se modeló a partir del escaneo del paso 2, en otro software. La foto del paso 4 es de otras plantillas.</p>
+
+<h2>La app por dentro</h2>
+<div class="shots" tabindex="0" role="group" aria-label="La app por dentro">
+<img src="/plantar-fit/img/shot-es-1.webp" alt="Pantalla de escaneo" width="600" height="1304" loading="lazy">
+<img src="/plantar-fit/img/shot-es-2.webp" alt="Los dos pies con largo, ancho y calidad" width="600" height="1304" loading="lazy">
+<img src="/plantar-fit/img/shot-es-3.webp" alt="La planta en 3D" width="600" height="1304" loading="lazy">
+<img src="/plantar-fit/img/shot-es-4.webp" alt="Guía paso a paso" width="600" height="1304" loading="lazy">
+<img src="/plantar-fit/img/shot-es-5.webp" alt="Los pacientes se quedan en el iPhone" width="600" height="1304" loading="lazy">
+</div>
+
+<h2>Preguntas</h2>
+<details><summary>¿Qué iPhone sirven?</summary><p>Cualquier iPhone con Face ID e iOS 18 o posterior. El escaneo usa la cámara TrueDepth, en el frente, así que los iPhone con Touch ID y los iPad no sirven.</p></details>
+<details><summary>¿Funciona con mi software de plantillas?</summary><p>Si abre STL, PLY u OBJ, sí. El archivo es la superficie de la planta, en milímetros. Pruébalo con tu software: las 3 primeras exportaciones son gratis.</p></details>
+<details><summary>¿La app diseña la plantilla?</summary><p>No. Escanea el pie y exporta el archivo. La plantilla la diseñas en el software que ya usas.</p></details>
+<details><summary>¿Puedo comprobar las medidas?</summary><p>Sí. Compara el largo con una regla. Si la diferencia pasa de 2 mm, calibra la escala en Ajustes con una caja de medida conocida.</p></details>
+<details><summary>¿Dónde quedan los pacientes y los escaneos?</summary><p>En tu iPhone. No hay cuenta ni servidor.</p></details>
+<details><summary>¿Cuánto cuesta?</summary><p>Escanear siempre es gratis, y las 3 primeras exportaciones también. Después, compra un paquete de 10 o 30 exportaciones o suscríbete a Pro para exportar sin límite. Una exportación vale para los dos pies.</p></details>
+<p class="meta">Las medidas son solo de referencia. plantar.fit no es un dispositivo médico y no hace diagnósticos. <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Términos de uso</a></p>
 </section>
 
 <section lang="fr" data-l="fr">
+<div class="hero">
+<div>
 <h1>Scanner 3D du pied pour semelles sur mesure</h1>
-<p>plantar.fit numérise la plante du pied avec la caméra Face ID de l'iPhone et exporte un fichier 3D en millimètres (STL, PLY ou OBJ) pour les logiciels de conception de semelles. Les patients et les numérisations restent sur votre iPhone.</p>
-<p>Nécessite un iPhone avec Face ID sous iOS 18 ou ultérieur. Gratuit sur l'App Store : la numérisation est toujours gratuite, tout comme les 3 premiers exports.</p>
-<p><a href="tutorial/#fr">Comment numériser</a> · <a href="support/#fr">Assistance</a> · <a href="privacy/#fr">Politique de confidentialité</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Conditions d'utilisation</a></p>
+<p class="lead">Numérisez la plante du pied avec la caméra Face ID de l'iPhone et ouvrez le fichier 3D en millimètres (STL, PLY ou OBJ) dans votre logiciel de semelles.</p>
+<p>Pour podologues, orthésistes, kinésithérapeutes et fabricants de semelles.</p>
+<p class="cta"><a class="store" href="https://apps.apple.com/app/id6836380611">Télécharger dans l'App Store</a> <a href="#steps">Voir les étapes</a></p>
+<p class="meta">iPhone avec Face ID, iOS 18 ou ultérieur. La numérisation est toujours gratuite, tout comme les 3 premiers exports.</p>
+</div>
+<video controls playsinline preload="none" width="720" height="1280" poster="/plantar-fit/img/poster-fr.webp" aria-label="Vidéo de 20 secondes : plantar.fit numérise les deux pieds et exporte les fichiers"><source src="/plantar-fit/video/fr.mp4" type="video/mp4"></video>
+</div>
+
+<h2 id="steps">De la numérisation à la semelle</h2>
+<ol class="flow">
+<li><img src="/plantar-fit/img/flow-app-fr.webp" alt="Écran de numérisation de plantar.fit : la plante du pied dans le contour et le message de bonne distance" width="640" height="800" loading="lazy"><h3>Numérisez</h3><p>Placez la plante du pied dans le contour, à 25–45 cm, et restez immobile une seconde. Rien ne touche le pied.</p></li>
+<li><img src="/plantar-fit/img/flow-scan.webp" alt="Maillage 3D de la plante d&#x27;un pied gauche" width="640" height="800" loading="lazy"><h3>Vérifiez et exportez</h3><p>Regardez le modèle 3D, la longueur et la largeur. Exportez les deux pieds en STL, PLY ou OBJ.</p></li>
+<li><img src="/plantar-fit/img/flow-insole.webp" alt="Modèle 3D d&#x27;une semelle avec cuvette talonnière et voûte, créée à partir de la numérisation" width="640" height="800" loading="lazy"><h3>Concevez</h3><p>Ouvrez le fichier dans votre logiciel de semelles et modelez la semelle sur la plante du pied.</p></li>
+<li><img src="/plantar-fit/img/flow-print.webp" alt="Imprimante 3D fabriquant deux semelles en TPU" width="640" height="800" loading="lazy"><h3>Imprimez ou fraisez</h3><p>Envoyez la semelle à l'imprimante 3D, à la fraiseuse ou à votre laboratoire.</p></li>
+</ol>
+<p class="meta">L'app fait les étapes 1 et 2. La semelle de l'étape 3 a été modélisée à partir de la numérisation de l'étape 2, dans un autre logiciel. La photo de l'étape 4 montre d'autres semelles.</p>
+
+<h2>Dans l'app</h2>
+<div class="shots" tabindex="0" role="group" aria-label="Dans l&#x27;app">
+<img src="/plantar-fit/img/shot-fr-1.webp" alt="Écran de numérisation" width="600" height="1304" loading="lazy">
+<img src="/plantar-fit/img/shot-fr-2.webp" alt="Les deux pieds avec longueur, largeur et qualité" width="600" height="1304" loading="lazy">
+<img src="/plantar-fit/img/shot-fr-3.webp" alt="La plante du pied en 3D" width="600" height="1304" loading="lazy">
+<img src="/plantar-fit/img/shot-fr-4.webp" alt="Guide pas à pas" width="600" height="1304" loading="lazy">
+<img src="/plantar-fit/img/shot-fr-5.webp" alt="Les patients restent sur l&#x27;iPhone" width="600" height="1304" loading="lazy">
+</div>
+
+<h2>Questions</h2>
+<details><summary>Quels iPhone sont compatibles ?</summary><p>Tout iPhone avec Face ID sous iOS 18 ou ultérieur. La numérisation utilise la caméra TrueDepth à l'avant : les iPhone avec Touch ID et les iPad ne sont pas compatibles.</p></details>
+<details><summary>Est-ce compatible avec mon logiciel de semelles ?</summary><p>S'il ouvre les fichiers STL, PLY ou OBJ, oui. Le fichier est la surface de la plante du pied, en millimètres. Essayez avec votre logiciel : les 3 premiers exports sont gratuits.</p></details>
+<details><summary>L'app conçoit-elle la semelle ?</summary><p>Non. Elle numérise le pied et exporte le fichier. Vous concevez la semelle dans le logiciel que vous utilisez déjà.</p></details>
+<details><summary>Puis-je vérifier les mesures ?</summary><p>Oui. Comparez la longueur avec une règle. Si l'écart dépasse 2 mm, calibrez l'échelle dans Réglages avec une boîte de taille connue.</p></details>
+<details><summary>Où sont conservés les patients et les numérisations ?</summary><p>Sur votre iPhone. Il n'y a ni compte ni serveur.</p></details>
+<details><summary>Combien ça coûte ?</summary><p>La numérisation est toujours gratuite, tout comme les 3 premiers exports. Ensuite, achetez un pack de 10 ou 30 exports ou abonnez-vous à Pro pour exporter sans limite. Un export couvre les deux pieds.</p></details>
+<p class="meta">Les mesures sont données à titre indicatif. plantar.fit n'est pas un dispositif médical et ne pose pas de diagnostic. <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Conditions d'utilisation</a></p>
 </section>
-<script src="lang.js"></script>
-</main>
-</body>
-</html>

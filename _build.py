@@ -37,7 +37,7 @@ def text(s):
 
 
 def describe(body):
-    p = next(text(m) for m in re.findall(r"<p>(.*?)</p>", body, re.S) if text(m))
+    p = next(text(m) for m in re.findall(r"<p(?: class=\"lead\")?>(.*?)</p>", body, re.S) if text(m))
     return p if len(p) <= 160 else p[:157].rsplit(" ", 1)[0] + "…"
 
 
@@ -64,6 +64,7 @@ def page_html(lang, page, body):
             "@context": "https://schema.org", "@type": "MobileApplication", "name": "plantar.fit",
             "operatingSystem": "iOS 18", "applicationCategory": "MedicalApplication", "description": desc,
             "url": url, "downloadUrl": STORE, "inLanguage": HTML_LANG[lang], "image": SITE + "icon.png",
+            "screenshot": [f"{SITE}img/shot-{lang}-{i}.webp" for i in range(1, 6)],
             "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, ensure_ascii=False) + "</script>\n"
     old = ""  # old links like privacy/#pt (in the App Store listing) land on the English page: send them on
     if lang == "en":
@@ -84,13 +85,14 @@ def page_html(lang, page, body):
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{SITE}icon.png">
+<meta property="og:image" content="{SITE}img/og-{lang}.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{BASE}icon.png">
 <link rel="apple-touch-icon" href="{BASE}apple-touch-icon.png">
 <link rel="stylesheet" href="{BASE}style.css">
 {old}{ld}</head>
 <body>
-<main>
+<main class="{page}">
 <header>
   <a class="mark" href="{BASE + path(lang, 'index')}"><img src="{BASE}icon.png" alt="" width="28" height="28">plantar<span>.fit</span></a>
   <nav aria-label="Language">{nav}</nav>
@@ -127,5 +129,8 @@ for page in PAGES:
 
 ## Pages
 """ + "".join(f"- {u}\n" for u in urls))
+missing = {m for f in ROOT.rglob("index.html") if "_src" not in f.parts
+           for m in re.findall(BASE + r"((?:img|video)/[\w.-]+)", f.read_text()) if not (ROOT / m).exists()}
+assert not missing, missing
 assert len(urls) == len(PAGES) * len(LANGS), len(urls)
 print(len(urls), "pages")
